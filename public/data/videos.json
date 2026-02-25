@@ -1,0 +1,59 @@
+{
+  "data": [
+    {
+      "title": "Diffusion algorithm",
+      "aspectRatio": 1,
+      "url": "/diffusion.mp4"
+    },
+    {
+      "title": "Falling words",
+      "aspectRatio": 1.75,
+      "url": "/falling-words.mp4"
+    },
+    {
+      "title": "Green hills",
+      "aspectRatio": 1,
+      "url": "/green-hills.mp4"
+    },
+    {
+      "title": "Pattern generator",
+      "aspectRatio": 1,
+      "url": "/grid.mp4"
+    },
+    {
+      "title": "Marching squares lowres",
+      "aspectRatio": 1,
+      "url": "/marching-squares-lowres.mp4"
+    },
+    {
+      "title": "Noise gallery",
+      "aspectRatio": 1,
+      "url": "/noise-gallery.mp4"
+    },
+    {
+      "title": "Marching squares",
+      "aspectRatio": 1,
+      "url": "/marching-squares.mp4"
+    },
+    {
+      "title": "Number grid",
+      "aspectRatio": 1,
+      "url": "/number-grid.mp4"
+    },
+    {
+      "title": "Organic chart",
+      "aspectRatio": 1,
+      "url": "/organic-chart.mp4"
+    },
+    {
+      "title": "Sliding UI",
+      "aspectRatio": 1,
+      "url": "/sliding-ui.mp4"
+    },
+    {
+      "title": "CSS window",
+      "aspectRatio": 1,
+      "url": "/window.mp4"
+    }
+  ]
+}
